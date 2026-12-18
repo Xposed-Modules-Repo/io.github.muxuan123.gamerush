@@ -12,6 +12,6 @@
 ## 注意事项：
 实际生效情况可能因设备型号、系统版本及手机管家版本而异。<br>
 本模块由 AI 辅助开发，经过本人实际使用，目前暂未发现明显 Bug，但仍可能存在未发现的问题或兼容性异常。<br>
-如在使用过程中遇到任何问题，欢迎通过邮件反馈：323401433@qq.com。<br>
+如在使用过程中遇到任何问题，欢迎通过邮件反馈：323401433@qq.com。<br><br>
 <img width="1304" height="600" alt="xiaoguo" src="https://github.com/user-attachments/assets/60a93baf-6f75-4399-a64e-833deb326cf8" />
 <img width="576" height="1024" alt="jietu" src="https://github.com/user-attachments/assets/3781fbf5-d63c-434f-8471-e43eaf47944b" />
